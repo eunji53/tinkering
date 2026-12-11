@@ -18,6 +18,10 @@
 | [popbill-bank-test](./popbill-bank-test) | 팝빌 EasyFinBank(계좌 거래내역 조회) API 연동 테스트. 수집요청 → 상태 폴링 → 거래내역 조회 흐름, 응답 마스킹 유닛테스트 포함 | 테스트 노트북 + 유닛테스트 |
 | [meeting-stt](./meeting-stt) | 회의 녹음(m4a 등)을 faster-whisper로 STT → 정해진 구조의 회의록 md 작성 → docx 템플릿에 채워 변환 | 도구 (사용 중) |
 | [voice-data-pipeline](./voice-data-pipeline) | 통화 녹음 STT(faster-whisper) → 로컬 LLM(Ollama)으로 유형 분류·요약 → 집계·시각화. 수신/발신 통화 분리 | 노트북 + 배치 스크립트 |
+| [sweettracker-usage](./sweettracker-usage) | 스윗트래커(택배 조회) API 키의 이용권 사용량 조회. 표준 라이브러리만 사용, 키 미출력 유닛테스트 포함 | 노트북 + 스크립트 + 유닛테스트 |
+| [image-merge](./image-merge) | 업체·상품코드별 상세 이미지 폴더를 자연 정렬 순서로 세로 병합(GIF 기준 구간 분리, 높이 제한 축소) | 도구 (배치 실행) |
+| [naver-trend-v1](./naver-trend-v1) | 네이버 DataLab 검색어 트렌드로 키워드 관심 상승 탐지. 90일 수집 → SQLite → 1/3/7/30일 변화 점수 → Top N 리포트 (sample 모드는 API 키 없이 실행) | CLI + 유닛테스트 |
+| [qwen-local-lab](./qwen-local-lab) | Qwen3 1.7B 로컬 실행 → CS 문의 분류 → QLoRA 미세조정 → 학습 전후 비교 → 주문정보 추출. 데이터는 가상 예제 | 노트북 4개 + 동일 Python 버전 |
 
 ## 공통 참고
 
