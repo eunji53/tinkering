@@ -14,7 +14,8 @@ smilebiz-van/
    ├─ 01_test_van_api.ipynb        # VAN 탭 8개 API 전부 GET 테스트 (서버체크·공통코드·매출집계·매출내역·입금 4종) + 결과 요약
    ├─ 02_cash_receipt_lookup.ipynb # 현금영수증 1건을 골라 반환 필드 전체 / 명세 대비 누락 필드 / 원본 JSON 확인
    ├─ 03_cash_receipt_fields.ipynb # 승인번호 여러 개의 현금영수증 반환 필드를 가로·세로로 비교
-   └─ 04_cash_receipt_audit.ipynb  # 기간 전체 페이지 조회 + 지정 승인번호의 기대값 vs 실제 승인·취소 대사
+   ├─ 04_cash_receipt_audit.ipynb  # 기간 전체 페이지 조회 + 지정 승인번호의 기대값 vs 실제 승인·취소 대사
+   └─ 05_card_payment_lookup.ipynb # 카드결제(GBN=1) 한 건 전체 필드 조회 + 승인번호별 비교표 (requests, python-dotenv 필요)
 ```
 
 `02`~`04` 노트북은 `van_test_helpers.py`의 `van_get()`/`fetch_pages()`를 그대로 씁니다.
