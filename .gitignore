@@ -22,6 +22,9 @@ frontend-learning/02-typescript/*.js
 
 # 실행 시 직접 채우거나 생성되는 데이터/캐시/결과물
 **/data/
+# qwen-local-lab의 data/는 직접 만든 가상 예제(JSONL)라 예외로 커밋
+!qwen-local-lab/data/
+qwen-local-lab/data/private/
 **/cache/
 **/output/
 *.xlsx

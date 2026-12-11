@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+models/
+output/
+data/private/
+*.safetensors
+*.gguf
+*.bin
+*.pt
+.env
+.env.*
+

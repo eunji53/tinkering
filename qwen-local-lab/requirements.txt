@@ -1,0 +1,11 @@
+# 먼저 README를 따라 NVIDIA CUDA 12.8용 PyTorch를 설치하세요.
+torch>=2.7,<3
+transformers>=4.51.3,<5
+peft>=0.15.2,<1
+accelerate>=1.6,<2
+bitsandbytes>=0.48,<1
+safetensors>=0.5,<1
+jupyterlab>=4,<5
+ipykernel>=6,<8
+matplotlib>=3.8,<4
+

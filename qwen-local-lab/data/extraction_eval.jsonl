@@ -1,0 +1,16 @@
+{"id":"ext-eval-001","input":"주문번호 Z921로 주문한 유리컵 40개 중 2개가 깨졌습니다. 파손된 2개를 교환해주세요.","expected":{"order_id":"Z921","product":"유리컵","request":"파손된 2개를 교환해주세요"}}
+{"id":"ext-eval-002","input":"상품은 무선 충전기입니다. 주문번호 X-832이고 받는 사람 연락처를 바꿔주세요.","expected":{"order_id":"X-832","product":"무선 충전기","request":"받는 사람 연락처를 바꿔주세요"}}
+{"id":"ext-eval-003","input":"주문번호 000946의 담요 60장을 샀습니다. 인쇄 시안을 보내주세요.","expected":{"order_id":"000946","product":"담요","request":"인쇄 시안을 보내주세요"}}
+{"id":"ext-eval-004","input":"텀블러 주문번호 W745입니다. 송장번호는 111122223333이에요. 도착 예정일을 알려주세요.","expected":{"order_id":"W745","product":"텀블러","request":"도착 예정일을 알려주세요"}}
+{"id":"ext-eval-005","input":"주문번호 V634의 에코백이 아직 준비 중이네요. 수량을 100개로 늘려주세요.","expected":{"order_id":"V634","product":"에코백","request":"수량을 100개로 늘려주세요"}}
+{"id":"ext-eval-006","input":"주문번호 U523으로 신청한 수건 건입니다. 배송지를 변경하고 거래명세서도 보내주세요.","expected":{"order_id":"U523","product":"수건","request":"배송지를 변경하고 거래명세서도 보내주세요"}}
+{"id":"ext-eval-007","input":"전화번호는 010-0000-5678이고 상품은 손거울이에요. 포장된 사진을 보내주세요.","expected":{"order_id":null,"product":"손거울","request":"포장된 사진을 보내주세요"}}
+{"id":"ext-eval-008","input":"송장번호 444455556666으로 받은 볼펜의 색상이 달라요. 교환 절차를 알려주세요.","expected":{"order_id":null,"product":"볼펜","request":"교환 절차를 알려주세요"}}
+{"id":"ext-eval-009","input":"주문번호 T412인데 상품명은 모르겠어요. 결제를 취소해주세요.","expected":{"order_id":"T412","product":null,"request":"결제를 취소해주세요"}}
+{"id":"ext-eval-010","input":"사이트 접속이 안 됩니다. 계정 잠금을 해제해주세요.","expected":{"order_id":null,"product":null,"request":"계정 잠금을 해제해주세요"}}
+{"id":"ext-eval-011","input":"주문번호 AA301과 BB302 중 어떤 건이 누락됐는지 모르겠어요. 두 주문을 조회해주세요.","expected":{"order_id":null,"product":null,"request":"두 주문을 조회해주세요"}}
+{"id":"ext-eval-012","input":"머그컵과 텀블러를 같이 받을 예정입니다. 두 상품을 합배송해주세요.","expected":{"order_id":null,"product":null,"request":"두 상품을 합배송해주세요"}}
+{"id":"ext-eval-013","input":"이메일 확인했습니다. 고맙습니다.","expected":{"order_id":null,"product":null,"request":null}}
+{"id":"ext-eval-014","input":"주문번호 CC203의 우산은 어제 받았습니다.","expected":{"order_id":"CC203","product":"우산","request":null}}
+{"id":"ext-eval-015","input":"작년 주문번호 DD104의 노트는 잘 썼습니다. 지금은 주문번호 EE105의 머그컵 건으로 파손 사진 접수 방법을 알려주세요.","expected":{"order_id":"EE105","product":"머그컵","request":"파손 사진 접수 방법을 알려주세요"}}
+{"id":"ext-eval-016","input":"우산 가격도 봤지만 이번에 구매하려는 상품은 휴대용 선풍기입니다. 충전 방식을 설명해주세요.","expected":{"order_id":null,"product":"휴대용 선풍기","request":"충전 방식을 설명해주세요"}}
