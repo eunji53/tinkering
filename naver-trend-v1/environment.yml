@@ -1,0 +1,9 @@
+name: naver-trend-v1
+channels:
+  - defaults
+dependencies:
+  - python=3.13
+  - sqlalchemy>=2.0,<3
+  - requests>=2.32,<3
+  - python-dotenv>=1.1,<2
+  - pytest>=8,<10
