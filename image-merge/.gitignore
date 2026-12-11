@@ -1,0 +1,18 @@
+# PC별 실제 작업 대상
+/image_merge_targets.json
+
+# 설치 파일, 캐시, 실행 기록
+/.venv/
+__pycache__/
+*.py[cod]
+/logs/
+/제거이미지/
+
+# 원본 이미지와 병합 결과는 별도 업무 폴더에서 관리
+/data/
+/output/
+/outputs/
+병합결과/
+병합결과_생성중/
+Thumbs.db
+.DS_Store
